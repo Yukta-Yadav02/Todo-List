@@ -1,0 +1,166 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Urbanist" , sans-serif;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+:root{
+    --primary-color:#1c2833;
+    --secondary-color:#fff;
+    --bg-color: #f2f3f4; 
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    color: #fff;
+    font-weight: 900;
+}
+
+h1{
+    font-size: 3.2rem;
+    font-weight: bold;
+}
+
+.todo-container{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 3%;
+    background-image: linear-gradient(100deg , #001214, #001f29);
+    color: white;
+    transition: 0.3s linear;
+    overflow: hidden;
+}
+
+.header,
+.form,
+.datetime{
+    margin: 0 1rem; 
+    min-height: 10vh;
+    width: 100%;
+
+}
+.header{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-size: 3rem;
+    min-height: 25vh;
+    width: 100%;
+}
+section h1{
+    color: #fff;
+    font-size: 4.8rem;
+    text-align: center;
+}
+
+.date-time{
+    font-size: 2.4rem;
+    text-align: center;
+}
+form{
+    display: flex;
+    font-size: 1.7rem;
+    justify-content: center;
+    margin: 15px 0;
+    padding: 0.8rem;
+    width: 100%;
+}
+
+
+form input {
+    padding: 10px;
+    font-size: 1.8rem;
+    letter-spacing: 0.1rem;
+    border: none;
+    outline: none;
+    border-top-left-radius: 17px;
+    border-bottom-left-radius: 17px;
+    max-width: 500px;
+    transition: background-color 200ms ease-in-out;
+    width: 100%;
+    background-color: #f2f3f4;
+    color: var(--primary-color);
+} 
+
+
+ .todo-btn{
+     padding: 10px;
+    font-size: 1.8rem;
+    letter-spacing: 0.1rem;
+     border-top-right-radius: 17px;
+    border-bottom-right-radius: 17px;
+    background-color: skyblue;
+    border: none;
+    outline: none;
+    color: #f2f3f4;
+    cursor: pointer;
+ }
+ .todo-btn :hover{
+    background-color: #d6c50d;
+ }
+
+ /* .checkList{
+    text-decoration: line-through;
+ }
+
+ .notCheckList{
+    text-decoration: none;
+ } */
+
+ .clear-btn {
+    background-color: #e74c3c;
+    font-size: 1.6rem;
+    padding: 1rem 2.2rem;
+    border-radius: 0.3rem;
+    -webkit-border-radius: 0.3rem;
+    -moz-border-radius: 0.3rem;
+    -ms-border-radius: 0.3rem;
+    -o-border-radius: 0.3rem;
+    cursor: pointer;
+ }
+
+ .task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 340px;
+  background-color: rgb(215, 250, 245);
+  padding: 10px 15px;
+  margin: 10px auto;
+  border-radius: 20px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  color: black;
+}
+
+/* Buttons for check and delete */
+.task-btn {
+  margin-left: 8px;
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.done-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+}
